@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Boxing_UnBoxing/Boxing_UnBoxing.csproj" />
+  <Project Path="DataTypes/DataTypes.csproj" />
+  <Project Path="Methods/Methods.csproj" />
+  <Project Path="Namespace/Namespace.csproj" />
+  <Project Path="Struct_Enum/Struct_Enum.csproj" />
+</Solution>
