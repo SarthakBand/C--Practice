@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Generics/Generics.csproj" />
+  <Project Path="OOP-Part02/OOP-Part02.csproj" />
+  <Project Path="OOP-Part04/OOP-Part04.csproj" />
+  <Project Path="OOP-Part3/OOP-Part03.csproj" />
+  <Project Path="OOP_Inheritance/OOP-Part01.csproj" />
+</Solution>
