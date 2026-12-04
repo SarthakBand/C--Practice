@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Delegates/Delegates.csproj" Id="86c84d38-e5a8-499d-97a2-724ba3a6a302" />
   <Project Path="Generics/Generics.csproj" />
   <Project Path="OOP-Part02/OOP-Part02.csproj" />
   <Project Path="OOP-Part04/OOP-Part04.csproj" />
