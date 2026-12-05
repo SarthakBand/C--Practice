@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Arrays/Arrays.csproj" Id="84ce79b1-9f3f-47eb-a4d7-cc6a9ba2bd9c" />
+  <Project Path="Events/Events.csproj" />
+  <Project Path="Generic_Delegates/Generic_Delegates.csproj" Id="a8281370-e4ce-46fd-a6e9-4672eb88e1bf" />
+  <Project Path="Improved-Events/Improved-Events.csproj" Id="45dfbd6a-b3e9-4687-b4e7-7a0bfa5f15ce" />
+</Solution>
