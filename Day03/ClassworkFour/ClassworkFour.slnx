@@ -1,6 +1,9 @@
 <Solution>
   <Project Path="Arrays/Arrays.csproj" Id="84ce79b1-9f3f-47eb-a4d7-cc6a9ba2bd9c" />
   <Project Path="Events/Events.csproj" />
+  <Project Path="Generic_Collections/Generic_Collections.csproj" Id="e5b6570a-7b48-4ce1-9055-7cd55f72d18b" />
   <Project Path="Generic_Delegates/Generic_Delegates.csproj" Id="a8281370-e4ce-46fd-a6e9-4672eb88e1bf" />
   <Project Path="Improved-Events/Improved-Events.csproj" Id="45dfbd6a-b3e9-4687-b4e7-7a0bfa5f15ce" />
+  <Project Path="Legacy_Collection/Legacy_Collection.csproj" Id="ed91f95d-573d-4ae4-8495-a6b24fcab5c7" />
+  <Project Path="Partial-Class/Partial-Class.csproj" Id="84b88767-d11c-4205-9e18-422c5044db02" />
 </Solution>
