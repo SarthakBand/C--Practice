@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="FileIO/FileIO.csproj" Id="7401c972-e011-4d00-b2f8-4713759c5255" />
+  <Project Path="Linq/Linq.csproj" Id="713a94ec-4622-421e-b1b0-e96e39e24c75" />
+  <Project Path="Nullables/Nullables.csproj" Id="6a9f24ac-6443-4d05-af4a-204a4ee34880" />
   <Project Path="Static-Demo/Static-Demo.csproj" />
 </Solution>
