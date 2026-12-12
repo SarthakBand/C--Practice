@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="MathLib/MathLib.csproj" Id="807af5a3-b807-47dc-acad-74f02cf61925" />
+  <Project Path="OOPBasics/OOPBasics.csproj" />
+  <Project Path="Reflections/Reflections.csproj" />
+  <Project Path="Serialization/Serialization.csproj" Id="5b1f67c6-e57e-44e9-b1bd-56f32968729e" />
+</Solution>
