@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EntityFrameworkPrac/EntityFrameworkPrac.csproj" Id="a7d61b58-d518-44c3-a8c7-2fb8fe709e50" />
+  <Project Path="LINQ_DifferedExecution/LINQ_DifferedExecution.csproj" Id="190ec0c2-8e86-427f-acec-652a43b4f65c" />
+  <Project Path="POCOLib/POCOLib.csproj" Id="4c11c092-0f51-4a5b-b9be-4575894dbad2" />
+  <Project Path="UserDefinedAttributes/UserDefinedAttributes.csproj" Id="790a746c-8a94-45e5-9048-9021c0cf160d" />
+  <Project Path="UserDefinedORM/UserDefinedORM.csproj" />
+</Solution>
