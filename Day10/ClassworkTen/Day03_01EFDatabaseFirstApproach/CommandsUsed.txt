@@ -1,0 +1,9 @@
+﻿Install-Package Microsoft.EntityFrameworkCore -Version 8.0.0; Install-Package Microsoft.EntityFrameworkCore.SqlServer -Version 8.0.0; Install-Package Microsoft.EntityFrameworkCore.Tools -Version 8.0.0; Install-Package Microsoft.EntityFrameworkCore.Design -Version 8.0.0
+
+
+
+//Create table in EMp with No, Name and Address like fields in Database KDB
+//Use connectionstring in  below command:
+
+
+ scaffold-dbcontext "Data Source = (LocalDB)\MSSQLLocalDB; Initial Catalog = KDB; Integrated Security = True;" Microsoft.EntityFrameworkCore.SqlServer -tables Emp -outputdir Models
