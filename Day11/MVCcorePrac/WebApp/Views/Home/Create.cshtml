@@ -1,0 +1,57 @@
+﻿@model IEnumerable<WebApp.Models.Emp>
+
+<html>
+<head>
+    <title>Create Record</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body class="container">
+
+    <h1>Create Record </h1>
+
+    <hr />
+
+    <a class="btn btn-primary" href="/Home/Index">
+        Back to Home
+    </a>
+
+    <hr />
+
+    <form action="/Home/AfterCreate" method="post">
+        <div class="table-responsive">
+
+            <table class="table table-bordered">
+
+                <tbody>
+                    <tr>
+                        <td>Name</td>
+                        <td>
+                            <input type="text" name="Name" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>
+                            <input type="text" name="Address" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <button class="btn btn-success">Add Create </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+    </form>
+
+</body>
+</html>
