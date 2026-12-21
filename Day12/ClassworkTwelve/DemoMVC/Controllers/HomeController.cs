@@ -1,4 +1,5 @@
-﻿using DemoMVC.Loggers;
+﻿using DemoMVC.Filters;
+using DemoMVC.Loggers;
 using DemoMVC.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Filters;
@@ -45,7 +46,7 @@ namespace DemoMVC.Controllers
 
 
         //[CustomFilter] --> This is moved to class and later to the base class !
-        //[AuthFilter]
+        [AuthFilter]
         public IActionResult Index()
         {
             return View("Index", "This is some model data as of now string");

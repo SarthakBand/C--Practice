@@ -1,0 +1,65 @@
+﻿@model EFcrudMVC.Models.Trainer
+
+@{
+    var subjects = ViewBag.Subjects as List<EFcrudMVC.Models.Subject>;
+}
+
+<html>
+<head>
+    <title>Create Trainer</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+</head>
+
+<body class="container">
+
+    <h2>Create Trainer</h2>
+
+    <hr />
+
+    <a href="/Trainer/Index" class="btn btn-primary">
+        Back Home
+    </a>
+
+    <hr />
+
+    <form action="/Trainer/AfterCreate" method="post">
+
+        <div class="mb-3">
+            <label>Trainer Name</label>
+
+            <input type="text"
+                   name="TrainerName"
+                   class="form-control"
+                   required />
+        </div>
+
+        <div class="mb-3">
+            <label>Select Subjects</label>
+
+            <select name="selectedSubjectIds"
+                    class="form-control"
+                    multiple
+                    size="6">
+
+                @foreach (var subject in subjects)
+                {
+                    <option value="@subject.SubjectId">
+                        @subject.SubjectTitle
+                    </option>
+                }
+
+            </select>
+
+            <small class="text-muted">
+                Hold Ctrl to select multiple subjects.
+            </small>
+        </div>
+
+        <button class="btn btn-success">
+            Add Trainer
+        </button>
+
+    </form>
+
+</body>
+</html>

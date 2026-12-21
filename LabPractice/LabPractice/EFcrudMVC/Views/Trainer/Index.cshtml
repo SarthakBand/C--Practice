@@ -1,0 +1,74 @@
+﻿@model List<EFcrudMVC.Models.Trainer>
+
+<html>
+<head>
+    <title>Trainer List</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+</head>
+
+<body class="container">
+
+    <h2>Trainer List</h2>
+
+    <hr />
+
+    <a href="/Trainer/Create" class="btn btn-primary">
+        Create Trainer
+    </a>
+
+    <hr />
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Trainer ID</th>
+                <th>Trainer Name</th>
+                <th>Subjects</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var trainer in Model)
+            {
+                <tr>
+                    <td>@trainer.TrainerId</td>
+
+                    <td>@trainer.TrainerName</td>
+
+                    <td>
+                        @foreach (var subject in trainer.Subjects)
+                        {
+                            <span class="badge bg-info text-dark">
+                                @subject.SubjectTitle
+                            </span>
+                        }
+                    </td>
+
+                    <td>
+                        <a class="btn btn-warning"
+                           href="/Trainer/Edit/@trainer.TrainerId">
+                            Edit
+                        </a>
+                    </td>
+
+                    <td>
+                        <form action="/Trainer/Delete/@trainer.TrainerId"
+                              method="post">
+                            <button class="btn btn-danger">
+                                Delete
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a href="/Home/Index" class="btn btn-secondary">
+        Employee Section
+    </a>
+
+</body>
+</html>

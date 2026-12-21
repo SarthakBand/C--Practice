@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoMVC/DemoMVC.csproj" />
+  <Project Path="DependencyInjection/DependencyInjection.csproj" />
+</Solution>

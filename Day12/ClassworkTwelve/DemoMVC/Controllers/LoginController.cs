@@ -13,7 +13,7 @@ namespace DemoMVC.Controllers
         [HttpPost]
         public IActionResult SignIn(User user)
         {
-            if(user.Username == "abc" && user.Password == "abc123")
+            if(user.UserName == "abc" && user.Password == "abc123")
             {
                 HttpContext.Session.SetString("IsLogged", "true");
                 return Redirect("/Home/Index");
